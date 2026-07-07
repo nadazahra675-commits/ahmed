@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="الموقع الرسمي للأستاذ أحمد أبو زهرة - مدرس أول علوم متميز ومتخصص في الفيزياء وعلوم الطبيعة. خبرة أكثر من 20 عاماً في التدريس الإعدادي والثانوي وتأهيل الطلاب للتفوق.">
+    <meta name="keywords" content="أحمد أبو زهرة, مدرس علوم, فيزياء, كيمياء, إعدادي, ثانوي, تعليم, تفوق, سنتر علوم, أسوان">
+    <meta name="author" content="الأستاذ أحمد أبو زهرة">
+    <title>الأستاذ أحمد أبو زهرة | مدرس أول علوم وفيزياء</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Header / Navbar -->
+    <header class="main-header">
+        <div class="container navbar-container">
+            <a href="#" class="logo" aria-label="الصفحة الرئيسية للأستاذ أحمد أبو زهرة">
+                <span class="logo-icon"><i data-lucide="atom"></i></span>
+                <span class="logo-text">أ. أحمد أبو زهرة</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link">عن الأستاذ</a></li>
+                    <li><a href="#stages" class="nav-link">المراحل</a></li>
+                    <li><a href="#schedule" class="nav-link">جدول الحصص</a></li>
+                    <li><a href="#method" class="nav-link">طريقة التدريس</a></li>
+                    <li><a href="#why-us" class="nav-link">لماذا نحن؟</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="تبديل المظهر (مظلم / مضيء)" title="تبديل المظهر">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+
+                <!-- Call to action button -->
+                <a href="#contact" class="btn btn-sm btn-outline nav-cta">احجز حصتك</a>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة الرئيسية" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge hero-badge reveal-fade">
+                        <span class="badge-dot"></span>
+                        مدرس أول علوم وفيزياء
+                    </span>
+                    <h1 class="hero-title reveal-slide-up">التميز في العلوم يبدأ من <span class="gradient-text">الفهم الحقيقي</span></h1>
+                    <p class="hero-lead reveal-slide-up">
+                        مع أكثر من 20 عامًا من الخبرة، نؤمن أن الفهم هو أساس التفوق، لذلك نقدم شرحًا مبسطًا، متابعة مستمرة، وتدريبًا مكثفًا يساعد كل طالب على تحقيق أفضل النتائج.
+                    </p>
+                    <div class="hero-actions reveal-slide-up">
+                        <a href="#contact" class="btn btn-primary">
+                            <i data-lucide="bookmark-check"></i>
+                            احجز مكانك الآن
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            <i data-lucide="info"></i>
+                            اكتشف المزيد
+                        </a>
+                    </div>
+                    <div class="hero-stats reveal-fade">
+                        <div class="stat-item">
+                            <span class="stat-number">+20</span>
+                            <span class="stat-label">سنة خبرة</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">+10K</span>
+                            <span class="stat-label">طالب متميز</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">نسبة النجاح والتفوق</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual reveal-fade">
+                    <div class="image-wrapper hero-image-wrapper">
+                        <div class="blob-bg"></div>
+                        <div class="animated-border-frame">
+                            <div class="animated-border-ring ring-1"></div>
+                            <div class="animated-border-ring ring-2"></div>
+                            <div class="animated-border-ring ring-3"></div>
+                            <img src="images/teacher_photo.jpg" alt="الأستاذ أحمد أبو زهرة - مدرس العلوم والفيزياء" class="hero-img floating-img teacher-real-photo">
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <i data-lucide="award" class="badge-icon"></i>
+                            <span>امتياز مع الشرف</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i data-lucide="lightbulb" class="badge-icon"></i>
+                            <span>شرح تفاعلي</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,32L60,42.7C120,53,240,75,360,74.7C480,75,600,53,720,48C840,43,960,53,1080,58.7C1200,64,1320,64,1380,64L1440,64L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="currentColor"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">من نحن</span>
+                    <h2 class="section-title">الأستاذ أحمد أبو زهرة</h2>
+                    <div class="title-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-image reveal-fade">
+                        <div class="image-wrapper">
+                            <img src="images/student_lab.jpg" alt="طلاب في مختبر العلوم" class="about-img">
+                            <div class="experience-card">
+                                <span class="exp-years">20+</span>
+                                <span class="exp-text">عاماً من العطاء والتفوق العلمي</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-info">
+                        <h3 class="about-headline reveal-slide-up">مدرس أول علوم ومتخصص في الفيزياء وعلوم الطبيعة</h3>
+                        <p class="about-description reveal-slide-up">
+                            الأستاذ أحمد أبو زهرة هو مدرس أول علوم، متخصص في الفيزياء وعلوم الطبيعة، ويتمتع بخبرة تزيد عن 20 عامًا في مجال التدريس. تخرج من كلية العلوم بجامعة أسوان بتقدير امتياز مع مرتبة الشرف، وكان من أوائل دفعته.
+                        </p>
+                        <p class="about-description reveal-slide-up">
+                            على مدار عقدين من الزمان، ساعد آلاف الطلاب على تحقيق التفوق الدراسي من خلال أسلوب شرح مبسط وسهل يعتمد على الفهم الحقيقي للمادة وتنمية التفكير العلمي والتحليل بدلاً من الحفظ والتلقين.
+                        </p>
+                        
+                        <!-- Qualifications inline -->
+                        <div class="qualifications-group reveal-slide-up" id="qualifications">
+                            <h4 class="qualifications-title"><i data-lucide="graduation-cap"></i> المؤهلات الأكاديمية والتميز:</h4>
+                            <ul class="qualifications-list">
+                                <li>
+                                    <span class="list-icon"><i data-lucide="check-circle-2"></i></span>
+                                    <span class="list-text">خريج كلية العلوم – جامعة أسوان.</span>
+                                </li>
+                                <li>
+                                    <span class="list-icon"><i data-lucide="check-circle-2"></i></span>
+                                    <span class="list-text">حاصل على تقدير امتياز مع مرتبة الشرف.</span>
+                                </li>
+                                <li>
+                                    <span class="list-icon"><i data-lucide="check-circle-2"></i></span>
+                                    <span class="list-text">من أوائل خريجي كلية العلوم بجامعة أسوان.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teaching Stages Section -->
+        <section id="stages" class="stages-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">المراحل الدراسية</span>
+                    <h2 class="section-title">المراحل التي نقوم بتدريسها</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-description">نغطي مناهج العلوم والفيزياء للمرحلتين الإعدادية والثانوية بأحدث الوسائل التعليمية.</p>
+                </div>
+
+                <div class="stages-grid">
+                    <!-- Prep 1 -->
+                    <div class="stage-card reveal-slide-up">
+                        <div class="stage-icon-wrap bg-blue-light">
+                            <i data-lucide="book-open"></i>
+                        </div>
+                        <h3 class="stage-name">الصف الأول الإعدادي</h3>
+                        <p class="stage-details">منهج العلوم المتكامل - تأسيس المفاهيم الفيزيائية والكيميائية الأساسية وتبسيط التجارب المخبرية.</p>
+                        <span class="stage-tag">المرحلة الإعدادية</span>
+                    </div>
+
+                    <!-- Prep 2 -->
+                    <div class="stage-card reveal-slide-up" style="animation-delay: 0.1s;">
+                        <div class="stage-icon-wrap bg-teal-light">
+                            <i data-lucide="microscope"></i>
+                        </div>
+                        <h3 class="stage-name">الصف الثاني الإعدادي</h3>
+                        <p class="stage-details">المناهج العلمية الحديثة - شرح طبقات الغلاف الجوي، الصوت والضوء، وتدريبات على المسائل المتنوعة.</p>
+                        <span class="stage-tag">المرحلة الإعدادية</span>
+                    </div>
+
+                    <!-- Prep 3 -->
+                    <div class="stage-card reveal-slide-up" style="animation-delay: 0.2s;">
+                        <div class="stage-icon-wrap bg-indigo-light">
+                            <i data-lucide="library"></i>
+                        </div>
+                        <h3 class="stage-name">الصف الثالث الإعدادي</h3>
+                        <p class="stage-details">الشهادة الإعدادية - التركيز على السرعة، الحركة، العدسات والمرايا، والوراثة لضمان الدرجة النهائية.</p>
+                        <span class="stage-tag">المرحلة الإعدادية</span>
+                    </div>
+
+                    <!-- Sec 1 -->
+                    <div class="stage-card reveal-slide-up" style="animation-delay: 0.3s;">
+                        <div class="stage-icon-wrap bg-violet-light">
+                            <i data-lucide="flask-conical"></i>
+                        </div>
+                        <h3 class="stage-name"><span class="coming-soon-badge">قريباً</span> الصف الأول الثانوي</h3>
+                        <p class="stage-details">الفيزياء الأساسية - دراسة القياس الفيزيائي، المتجهات، قوانين الحركة والجاذبية وصياغة حل المسائل بكفاءة.</p>
+                        <span class="stage-tag">المرحلة الثانوية</span>
+                    </div>
+
+                    <!-- Sec 2 -->
+                    <div class="stage-card reveal-slide-up" style="animation-delay: 0.4s;">
+                        <div class="stage-icon-wrap bg-purple-light">
+                            <i data-lucide="activity"></i>
+                        </div>
+                        <h3 class="stage-name"><span class="coming-soon-badge">قريباً</span> الصف الثاني الثانوي</h3>
+                        <p class="stage-details">الفيزياء المتقدمة - دراسة الحركة الموجية، خواص الضوء، سريان السوائل والغازات، والتحضير للثانوية العامة.</p>
+                        <span class="stage-tag">المرحلة الثانوية</span>
+                    </div>
+
+                    <!-- Sec 3 -->
+                    <div class="stage-card reveal-slide-up" style="animation-delay: 0.5s;">
+                        <div class="stage-icon-wrap bg-pink-light">
+                            <i data-lucide="atom"></i>
+                        </div>
+                        <h3 class="stage-name">الصف الثالث الثانوي</h3>
+                        <p class="stage-details">الفيزياء للثانوية العامة - الكهربية، المغناطيسية، والفيزياء الحديثة بأسلوب تحليلي يواكب نظام الامتحانات الجديد.</p>
+                        <span class="stage-tag">المرحلة الثانوية</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Class Schedule Section -->
+        <section id="schedule" class="schedule-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">المواعيد</span>
+                    <h2 class="section-title">جدول الحصص الأسبوعي</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-description">اختر الصف الدراسي المناسب لتستعرض المواعيد التفصيلية للمجموعات المتاحة.</p>
+                </div>
+
+                <!-- Schedule Switcher Tabs -->
+                <div class="schedule-tabs reveal-slide-up" role="tablist" aria-label="جداول الصفوف الدراسية">
+                    <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="prep-1-panel" id="prep-1-tab">
+                        <i data-lucide="chevron-left"></i> الصف الأول الإعدادي
+                    </button>
+                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="prep-2-panel" id="prep-2-tab">
+                        <i data-lucide="chevron-left"></i> الصف الثاني الإعدادي
+                    </button>
+                    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="prep-3-panel" id="prep-3-tab">
+                        <i data-lucide="chevron-left"></i> الصف الثالث الإعدادي
+                    </button>
+                </div>
+
+                <!-- Schedule Panels -->
+                <div class="schedule-panels reveal-fade">
+                    
+                    <!-- Panel 1 -->
+                    <div class="schedule-panel active" id="prep-1-panel" role="tabpanel" aria-labelledby="prep-1-tab">
+                        <div class="schedule-grid">
+                            <!-- Group 1 -->
+                            <div class="schedule-card group-boys">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users"></i> مجموعة الأولاد</span>
+                                    <h3 class="schedule-grade">الصف الأول الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الأحد والأربعاء</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">1:00 ظهرًا</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20مجموعة%20الأولاد%20-%20الصف%20الأول%20الإعدادي%20(الأحد%20والأربعاء%201:00%20ظهرًا)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Group 2 -->
+                            <div class="schedule-card group-girls">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users"></i> مجموعة البنات</span>
+                                    <h3 class="schedule-grade">الصف الأول الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">1:00 ظهرًا</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20مجموعة%20البنات%20-%20الصف%20الأول%20الإعدادي%20(الاثنين%20والخميس%201:00%20ظهرًا)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+
+                            <!-- Group 3 -->
+                            <div class="schedule-card group-mixed">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users-round"></i> مجموعة مشتركة</span>
+                                    <h3 class="schedule-grade">الصف الأول الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">5:00 مساءً</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20المجموعة%20المشتركة%20-%20الصف%20الأول%20الإعدادي%20(الاثنين%20والخميس%205:00%20مساءً)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 2 -->
+                    <div class="schedule-panel" id="prep-2-panel" role="tabpanel" aria-labelledby="prep-2-tab" hidden>
+                        <div class="schedule-grid">
+                            <!-- Group 1 -->
+                            <div class="schedule-card group-boys">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users"></i> مجموعة الأولاد</span>
+                                    <h3 class="schedule-grade">الصف الثاني الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الأحد والأربعاء</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">2:00 ظهرًا</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20مجموعة%20الأولاد%20-%20الصف%20الثاني%20الإعدادي%20(الأحد%20والأربعاء%202:00%20ظهرًا)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Group 2 -->
+                            <div class="schedule-card group-girls">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users"></i> مجموعة البنات</span>
+                                    <h3 class="schedule-grade">الصف الثاني الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">2:00 ظهرًا</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20مجموعة%20البنات%20-%20الصف%20الثاني%20الإعدادي%20(الاثنين%20والخميس%202:00%20ظهرًا)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+
+                            <!-- Group 3 -->
+                            <div class="schedule-card group-mixed">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users-round"></i> مجموعة مشتركة</span>
+                                    <h3 class="schedule-grade">الصف الثاني الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">6:00 مساءً</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20المجموعة%20المشتركة%20-%20الصف%20الثاني%20الإعدادي%20(الاثنين%20والخميس%206:00%20مساءً)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 3 -->
+                    <div class="schedule-panel" id="prep-3-panel" role="tabpanel" aria-labelledby="prep-3-tab" hidden>
+                        <div class="schedule-grid">
+                            <!-- Group 1 -->
+                            <div class="schedule-card group-girls">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users"></i> مجموعة البنات</span>
+                                    <h3 class="schedule-grade">الصف الثالث الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الأحد والأربعاء</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">3:00 مساءً</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20مجموعة%20البنات%20-%20الصف%20الثالث%20الإعدادي%20(الأحد%20والأربعاء%203:00%20مساءً)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Group 2 -->
+                            <div class="schedule-card group-mixed">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users-round"></i> مجموعة مشتركة (أ)</span>
+                                    <h3 class="schedule-grade">الصف الثالث الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">3:00 مساءً</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20المجموعة%20المشتركة%20(أ)%20-%20الصف%20الثالث%20الإعدادي%20(الاثنين%20والخميس%203:00%20مساءً)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+
+                            <!-- Group 3 -->
+                            <div class="schedule-card group-mixed">
+                                <div class="card-glow"></div>
+                                <div class="schedule-header">
+                                    <span class="group-gender-badge"><i data-lucide="users-round"></i> مجموعة مشتركة (ب)</span>
+                                    <h3 class="schedule-grade">الصف الثالث الإعدادي</h3>
+                                </div>
+                                <div class="schedule-body">
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="calendar"></i>
+                                        <div>
+                                            <span class="info-title">الأيام</span>
+                                            <span class="info-value">الاثنين والخميس</span>
+                                        </div>
+                                    </div>
+                                    <div class="schedule-info-item">
+                                        <i data-lucide="clock-4"></i>
+                                        <div>
+                                            <span class="info-title">التوقيت</span>
+                                            <span class="info-value">4:00 مساءً</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="schedule-footer">
+                                    <a href="https://wa.me/201063232457?text=أريد%20الحجز%20في%20المجموعة%20المشتركة%20(ب)%20-%20الصف%20الثالث%20الإعدادي%20(الاثنين%20والخميس%204:00%20مساءً)" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary btn-block">احجز في هذه المجموعة</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Teaching Method Section -->
+        <section id="method" class="method-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">منهجية التعليم</span>
+                    <h2 class="section-title">طريقتنا في التدريس والتفوق</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-description">نعتمد على استراتيجيات حديثة تركز على إدراك الطالب واكتسابه المهارات العلمية.</p>
+                </div>
+
+                <div class="method-grid">
+                    <!-- Method 1 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="sparkles"></i></div>
+                        <h3 class="method-title">شرح مبسط وسهل</h3>
+                        <p class="method-desc">تبسيط المفاهيم المعقدة وربطها بالواقع لتسهيل استيعابها.</p>
+                    </div>
+
+                    <!-- Method 2 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="milestone"></i></div>
+                        <h3 class="method-title">شرح وفق أحدث المناهج</h3>
+                        <p class="method-desc">تحديث المواد الدراسية باستمرار لتواكب تطورات المنظومة التعليمية.</p>
+                    </div>
+
+                    <!-- Method 3 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="clock"></i></div>
+                        <h3 class="method-title">متابعة مستمرة</h3>
+                        <p class="method-desc">مراقبة مستمرة لمستوى الطالب الأكاديمي وإبلاغ أولياء الأمور دوريًا.</p>
+                    </div>
+
+                    <!-- Method 4 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="file-text"></i></div>
+                        <h3 class="method-title">واجبات منزلية منتظمة</h3>
+                        <p class="method-desc">تكليفات وتدريبات دورية لتثبيت المعلومات المكتسبة في الحصة.</p>
+                    </div>
+
+                    <!-- Method 5 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="pencil-line"></i></div>
+                        <h3 class="method-title">حل مكثف داخل الحصة</h3>
+                        <p class="method-desc">تطبيقات عملية وحل مئات المسائل والأفكار المتنوعة خلال الدرس.</p>
+                    </div>
+
+                    <!-- Method 6 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="smile"></i></div>
+                        <h3 class="method-title">التأكد من فهم الطالب</h3>
+                        <p class="method-desc">نقاشات تفاعلية واستبيانات فورية للتأكد من زوال أي غموض لدى الطلاب.</p>
+                    </div>
+
+                    <!-- Method 7 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="brain-circuit"></i></div>
+                        <h3 class="method-title">تنمية مهارات التفكير والتحليل</h3>
+                        <p class="method-desc">تدريب الطلاب على التحليل المنطقي وحل المشكلات بأسلوب علمي سليم.</p>
+                    </div>
+
+                    <!-- Method 8 -->
+                    <div class="method-card reveal-slide-up">
+                        <div class="method-icon"><i data-lucide="heart-handshake"></i></div>
+                        <h3 class="method-title">الاهتمام بكل طالب بشكل فردي</h3>
+                        <p class="method-desc">توجيه الدعم الفردي للطلاب الذين يحتاجون رعاية إضافية لتحسين أدائهم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="why-us-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">مميزاتنا</span>
+                    <h2 class="section-title">لماذا تختار الأستاذ أحمد أبو زهرة؟</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-description">نصنع فارقاً حقيقياً في المسيرة الدراسية لكل طالب عبر ركائز القوة والخبرة لدينا.</p>
+                </div>
+
+                <div class="why-us-grid">
+                    <!-- Feature 1 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">01</div>
+                        <h3 class="why-title">أكثر من 20 عامًا من الخبرة</h3>
+                        <p class="why-desc">ممارسة التدريس لجيل كامل والوعي التام بجميع تفاصيل الامتحانات وثغرات المناهج.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">02</div>
+                        <h3 class="why-title">امتياز مع مرتبة الشرف</h3>
+                        <p class="why-desc">تأسيس أكاديمي قوي ينعكس على عمق المادة العلمية المقدمة للطلاب ودقة الشرح.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">03</div>
+                        <h3 class="why-title">من أوائل كلية العلوم</h3>
+                        <p class="why-desc">التفوق طبع نغرسه في نفوس طلابنا، فالأستاذ كان قدوة في مسيرته الجامعية كأحد الأوائل.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">04</div>
+                        <h3 class="why-title">شرح بسيط وواضح</h3>
+                        <p class="why-desc">إيصال أصعب قوانين الفيزياء وعلوم الطبيعة بسلاسة ويسر يضمن تعلق الطالب بالمادة.</p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">05</div>
+                        <h3 class="why-title">متابعة مستمرة</h3>
+                        <p class="why-desc">تواصل دائم واختبارات دورية لقياس التقدم وتحديد نقاط الضعف لمعالجتها فوراً.</p>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">06</div>
+                        <h3 class="why-title">تدريب عملي مكثف</h3>
+                        <p class="why-desc">حل آلاف الأسئلة من بنك المعرفة والامتحانات السابقة للتعود على بيئة الاختبارات.</p>
+                    </div>
+
+                    <!-- Feature 7 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">07</div>
+                        <h3 class="why-title">مواكبة المناهج الحديثة</h3>
+                        <p class="why-desc">التكيف السريع مع أي تعديلات وزارية وشرح جزئيات الفهم والتحليل الحديثة.</p>
+                    </div>
+
+                    <!-- Feature 8 -->
+                    <div class="why-card reveal-fade">
+                        <div class="why-num">08</div>
+                        <h3 class="why-title">التركيز على تحقيق أعلى النتائج</h3>
+                        <p class="why-desc">هدفنا الأساسي ليس النجاح فقط، بل الوصول لقمة الدرجات وبلوغ كليات القمة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">تواصل معنا</span>
+                    <h2 class="section-title">ابدأ رحلة التميز اليوم</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-description">احجز مكانك في مجموعات الأستاذ أحمد أبو زهرة أو تواصل معنا للاستفسار.</p>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Contact Info Card -->
+                    <div class="contact-info-card reveal-fade" style="width: 100%;">
+                        <div class="info-card-glow"></div>
+                        <h3 class="contact-info-title">معلومات الاتصال والحجز</h3>
+                        <p class="contact-info-intro">يسعدنا تواصلكم معنا للرد على جميع استفساراتكم المتعلقة بالمناهج والمواعيد ومواقع الحصص.</p>
+                        
+                        <div class="info-details-list">
+                            <!-- Info 1 -->
+                            <div class="info-detail-item">
+                                <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">مكان التدريس والعنوان</span>
+                                    <span class="detail-val">داخل السنتر فقط - بجوار جامع الغراينة</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Info 2 -->
+                            <div class="info-detail-item">
+                                <div class="detail-icon"><i data-lucide="phone"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">رقم الهاتف</span>
+                                    <span class="detail-val" dir="ltr">01063232457</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Info 3 -->
+                            <div class="info-detail-item">
+                                <div class="detail-icon"><i data-lucide="message-square"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">واتساب</span>
+                                    <span class="detail-val" dir="ltr">01063232457</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Communication Buttons -->
+                        <div class="quick-contact-actions">
+                            <a href="tel:01063232457" class="btn btn-call btn-block">
+                                <i data-lucide="phone-call"></i>
+                                اتصل بنا الآن
+                            </a>
+                            <a href="https://wa.me/201063232457?text=أريد%20الاستفسار%20عن%20مجموعات%20العلوم%20والفيزياء" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">
+                                <i data-lucide="message-circle"></i>
+                                مراسلة عبر واتساب
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i data-lucide="atom"></i></span>
+                    <span class="logo-text">أ. أحمد أبو زهرة</span>
+                </a>
+                <p class="footer-tagline">معًا نصنع مستقبلاً علميًا مشرقًا لأبنائنا مبنيًا على الفهم والتفوق.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">روابط سريعة</h4>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#about">عن الأستاذ</a></li>
+                    <li><a href="#stages">المراحل الدراسية</a></li>
+                    <li><a href="#schedule">جدول الحصص</a></li>
+                    <li><a href="#contact">احجز الآن</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4 class="footer-title">تواصل سريع</h4>
+                <p><i data-lucide="phone"></i> 01063232457</p>
+                <p><i data-lucide="map-pin"></i> بجوار جامع الغراينة - داخل السنتر</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">
+                    &copy; 2026 جميع الحقوق محفوظة للأستاذ <span class="teacher-name">أحمد أبو زهرة</span>.
+                </p>
+                <p class="developer">صمم بكل حب لخدمة التفوق العلمي</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="الرجوع إلى أعلى الصفحة" title="الرجوع إلى أعلى الصفحة">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
